@@ -13,3 +13,4 @@ Full Stack Developer with 9+ years of experience building web and mobile product
 
 ## Let's talk
 LinkedIn: https://www.linkedin.com/in/azhar-omar-bb23839a
+
